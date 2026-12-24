@@ -1,0 +1,478 @@
+{
+ "formato": 1,
+ "edicao": 3,
+ "fonte": "https://raw.githubusercontent.com/RenatoCicolim/aeternus-arquivos/main",
+ "launcher": {},
+ "jogos": [
+  {
+   "id": "era-de-ragnarok",
+   "nome": "Era de Ragnarök",
+   "frase": "Quatro nações disputam os mundos antes do último inverno. Comande uma delas, contra a máquina ou contra até três amigos.",
+   "detalhes": [
+    "1 a 4 jogadores",
+    "Estratégia por turnos",
+    "Windows 10 ou 11"
+   ],
+   "cores": {
+    "fundo": "#131b20",
+    "painel": "#1f2a30",
+    "texto": "#eadfc4",
+    "texto_fraco": "#b9b09a",
+    "destaque": "#d8562f",
+    "sobre_destaque": "#fff6e6"
+   },
+   "icone": "era-de-ragnarok/icone.webp",
+   "logo": "era-de-ragnarok/logo.webp",
+   "fundo": "era-de-ragnarok/fundo.webp",
+   "musica": "era-de-ragnarok/tema.ogg",
+   "fonte_titulo": "era-de-ragnarok/titulo.ttf",
+   "destaques": {
+    "titulo": "Quatro nações, quatro vitórias",
+    "figuras": "Cartas de habilidade",
+    "itens": [
+     {
+      "nome": "Imperium Arcana",
+      "cor": "#8fb8f0",
+      "emblema": "era-de-ragnarok/brasao-imperium.webp",
+      "fundo": "era-de-ragnarok/fundo-imperium.webp",
+      "texto": "Império de magos que avança sob a luz dos cristais, com um Arqui-Imperador imortal. Na partida média, vence quem domina 21 territórios, com a Capital entre eles.",
+      "figuras": [
+       {
+        "imagem": "era-de-ragnarok/cartas/imperium_passo.webp",
+        "nome": "Passo do Arqui-Imperador"
+       },
+       {
+        "imagem": "era-de-ragnarok/cartas/imperium_lanca.webp",
+        "nome": "Lança de Mana"
+       },
+       {
+        "imagem": "era-de-ragnarok/cartas/imperium_egide.webp",
+        "nome": "Égide Rúnica"
+       },
+       {
+        "imagem": "era-de-ragnarok/cartas/imperium_cerco.webp",
+        "nome": "Engenho de Cerco"
+       },
+       {
+        "imagem": "era-de-ragnarok/cartas/imperium_estrada.webp",
+        "nome": "Estrada Imperial"
+       },
+       {
+        "imagem": "era-de-ragnarok/cartas/imperium_refracao.webp",
+        "nome": "Refração Arcana"
+       },
+       {
+        "imagem": "era-de-ragnarok/cartas/imperium_anexacao.webp",
+        "nome": "Tratado de Anexação"
+       },
+       {
+        "imagem": "era-de-ragnarok/cartas/imperium_decreto.webp",
+        "nome": "Decreto Imperial"
+       }
+      ]
+     },
+     {
+      "nome": "Alvorecer Sombrio",
+      "cor": "#f08a68",
+      "emblema": "era-de-ragnarok/brasao-alvorecer.webp",
+      "fundo": "era-de-ragnarok/fundo-alvorecer.webp",
+      "texto": "Hordas de mortos-vivos atrás dos tronos dos vivos. Na partida média, vence ao manter duas Capitais inimigas e a sua ao mesmo tempo.",
+      "figuras": [
+       {
+        "imagem": "era-de-ragnarok/cartas/alvorecer_colheita.webp",
+        "nome": "Colheita de Almas"
+       },
+       {
+        "imagem": "era-de-ragnarok/cartas/alvorecer_levante.webp",
+        "nome": "Levante dos Mortos"
+       },
+       {
+        "imagem": "era-de-ragnarok/cartas/alvorecer_marcha.webp",
+        "nome": "Marcha dos Condenados"
+       },
+       {
+        "imagem": "era-de-ragnarok/cartas/alvorecer_ossos.webp",
+        "nome": "Pacto de Ossos"
+       },
+       {
+        "imagem": "era-de-ragnarok/cartas/alvorecer_noite.webp",
+        "nome": "Noite sem Fim"
+       },
+       {
+        "imagem": "era-de-ragnarok/cartas/alvorecer_praga.webp",
+        "nome": "Praga Rastejante"
+       },
+       {
+        "imagem": "era-de-ragnarok/cartas/alvorecer_erguer.webp",
+        "nome": "Erguer Templo"
+       },
+       {
+        "imagem": "era-de-ragnarok/cartas/alvorecer_mortalha.webp",
+        "nome": "Mortalha"
+       }
+      ]
+     },
+     {
+      "nome": "Círculo de Gaia",
+      "cor": "#a5cc7c",
+      "emblema": "era-de-ragnarok/brasao-gaia.webp",
+      "fundo": "era-de-ragnarok/fundo-gaia.webp",
+      "texto": "Conclave da natureza, unido pelas raízes da Árvore do Mundo. Vence quando não resta nenhum Templo Necromântico no mapa.",
+      "figuras": [
+       {
+        "imagem": "era-de-ragnarok/cartas/gaia_furia.webp",
+        "nome": "Fúria da Floresta"
+       },
+       {
+        "imagem": "era-de-ragnarok/cartas/gaia_treants.webp",
+        "nome": "Chamado dos Treants"
+       },
+       {
+        "imagem": "era-de-ragnarok/cartas/gaia_seiva.webp",
+        "nome": "Seiva da Vida"
+       },
+       {
+        "imagem": "era-de-ragnarok/cartas/gaia_florescer.webp",
+        "nome": "Florescer"
+       },
+       {
+        "imagem": "era-de-ragnarok/cartas/gaia_raizes.webp",
+        "nome": "Raízes Famintas"
+       },
+       {
+        "imagem": "era-de-ragnarok/cartas/gaia_caminho.webp",
+        "nome": "Caminho das Raízes"
+       },
+       {
+        "imagem": "era-de-ragnarok/cartas/gaia_purificacao.webp",
+        "nome": "Purificação"
+       },
+       {
+        "imagem": "era-de-ragnarok/cartas/gaia_esporos.webp",
+        "nome": "Nuvem de Esporos"
+       }
+      ]
+     },
+     {
+      "nome": "Ordem do Vazio",
+      "cor": "#c6a5ea",
+      "emblema": "era-de-ragnarok/brasao-vazio.webp",
+      "fundo": "era-de-ragnarok/fundo-vazio.webp",
+      "texto": "Ordem antimagia que alimenta o Pai do Abismo. Vence ao absorver sete Cristais de Mana sem perder a própria Capital.",
+      "figuras": [
+       {
+        "imagem": "era-de-ragnarok/cartas/vazio_fome.webp",
+        "nome": "Fome do Abismo"
+       },
+       {
+        "imagem": "era-de-ragnarok/cartas/vazio_cultistas.webp",
+        "nome": "Cultistas do Abismo"
+       },
+       {
+        "imagem": "era-de-ragnarok/cartas/vazio_colapso.webp",
+        "nome": "Colapso"
+       },
+       {
+        "imagem": "era-de-ragnarok/cartas/vazio_fenda.webp",
+        "nome": "Fenda"
+       },
+       {
+        "imagem": "era-de-ragnarok/cartas/vazio_devorar.webp",
+        "nome": "Devorar Magia"
+       },
+       {
+        "imagem": "era-de-ragnarok/cartas/vazio_mare.webp",
+        "nome": "Maré Abissal"
+       },
+       {
+        "imagem": "era-de-ragnarok/cartas/vazio_eco.webp",
+        "nome": "Eco do Nada"
+       },
+       {
+        "imagem": "era-de-ragnarok/cartas/vazio_silencio.webp",
+        "nome": "Silêncio"
+       }
+      ]
+     }
+    ]
+   },
+   "galeria": [
+    {
+     "imagem": "era-de-ragnarok/galeria/midgard.webp",
+     "legenda": "Midgard, terra do Imperium Arcana"
+    },
+    {
+     "imagem": "era-de-ragnarok/galeria/partida.webp",
+     "legenda": "Os quatro reinos em volta da Ilha de Ragnarök"
+    },
+    {
+     "imagem": "era-de-ragnarok/galeria/serpente.webp",
+     "legenda": "A Serpente do Mundo emerge"
+    },
+    {
+     "imagem": "era-de-ragnarok/galeria/lanca-de-mana.webp",
+     "legenda": "Lança de Mana, uma das 32 cartas"
+    },
+    {
+     "imagem": "era-de-ragnarok/galeria/tutorial.webp",
+     "legenda": "O tutorial ensina dentro da partida"
+    },
+    {
+     "imagem": "era-de-ragnarok/galeria/abertura.webp",
+     "legenda": "A cinemática de abertura"
+    }
+   ],
+   "novidades": [
+    {
+     "versao": "0.11.1",
+     "data": "24 de dezembro de 2026",
+     "itens": [
+      "A Serpente do Mundo aparece com menos frequência e com som mais discreto."
+     ]
+    },
+    {
+     "versao": "0.11",
+     "data": "24 de dezembro de 2026",
+     "itens": [
+      "Tutorial com seis lições jogáveis.",
+      "Serpente do Mundo em 3D, em volta do mar.",
+      "Cartas, eventos, personagens e construções redesenhados.",
+      "Eco na voz da abertura."
+     ]
+    },
+    {
+     "versao": "0.10",
+     "data": "23 de dezembro de 2026",
+     "itens": [
+      "Cinemática de abertura, com voz e orquestra.",
+      "Partidas salvas com nome."
+     ]
+    },
+    {
+     "versao": "0.9",
+     "data": "23 de dezembro de 2026",
+     "itens": [
+      "Oito ilhas, rotas marítimas e mar com criaturas.",
+      "Dez eventos mundiais novos.",
+      "Cada uma das 32 cartas ganhou efeito e som próprios."
+     ]
+    }
+   ],
+   "pacote": {
+    "versao": "0.11.1",
+    "url": "https://github.com/RenatoCicolim/aeternus-arquivos/releases/download/r1/EraDeRagnarok.zip",
+    "nome": "EraDeRagnarok.zip",
+    "tamanho": 218803955,
+    "instalado": 317604919,
+    "sha256": "616ec83dcdffddaf7a8ddeadf07d7bc4e97ee5cf8986c955c188d480fd16cbd8",
+    "executavel": "EraDeRagnarok/EraDeRagnarok.exe"
+   }
+  }
+ ],
+ "arquivos": {
+  "era-de-ragnarok/brasao-alvorecer.webp": {
+   "tamanho": 4118,
+   "sha256": "8383d1694f0dd548b197816df1ccd10a4daf32ada218ccb726d1915c408e5c3c"
+  },
+  "era-de-ragnarok/brasao-gaia.webp": {
+   "tamanho": 7470,
+   "sha256": "f8745f993800a34f74fa92ab43405da38f4ac106c4bd8aded7a6d8e7ba7773ba"
+  },
+  "era-de-ragnarok/brasao-imperium.webp": {
+   "tamanho": 2708,
+   "sha256": "3d509bbcb666675d20e89618c0fce359e0613f1fe9e6b550d4bcf5727849094c"
+  },
+  "era-de-ragnarok/brasao-vazio.webp": {
+   "tamanho": 4512,
+   "sha256": "f8d284048d4cc48860f51c5b3370c05c44ae22416614517bfdfdfd03e8dc4c4e"
+  },
+  "era-de-ragnarok/cartas/alvorecer_colheita.webp": {
+   "tamanho": 48382,
+   "sha256": "c213ea07e4a38cf928e799c2954a400c63f5835f234331e7f7fd4862ea149a5a"
+  },
+  "era-de-ragnarok/cartas/alvorecer_erguer.webp": {
+   "tamanho": 48864,
+   "sha256": "e73317b7b20531a04d66952c7a7ae95a69413ae1ca0b20caf59389ddb8accce5"
+  },
+  "era-de-ragnarok/cartas/alvorecer_levante.webp": {
+   "tamanho": 49716,
+   "sha256": "82b7273d04086e1a280439e7074fcf79fb0a4fe433abd5a9aeb4e5b87115e98c"
+  },
+  "era-de-ragnarok/cartas/alvorecer_marcha.webp": {
+   "tamanho": 55594,
+   "sha256": "9b19aa9e29f29f038d596ae20d6083dd63cfe4819bf982dd302f899e64ed03e6"
+  },
+  "era-de-ragnarok/cartas/alvorecer_mortalha.webp": {
+   "tamanho": 43514,
+   "sha256": "d5ffc26a2e19663f03259be69e374b957bfd8c8c2c3da77b38c6ad014be2bc99"
+  },
+  "era-de-ragnarok/cartas/alvorecer_noite.webp": {
+   "tamanho": 47856,
+   "sha256": "3851b1a12e24fc881692f63287fd5eaf1e78ffbd8ad45b8d77e3a04058bf544a"
+  },
+  "era-de-ragnarok/cartas/alvorecer_ossos.webp": {
+   "tamanho": 49610,
+   "sha256": "7f09aa5736a2422d8c8c24e2da8f06fe1d802540d0cfcaf3a8f835e0944d9398"
+  },
+  "era-de-ragnarok/cartas/alvorecer_praga.webp": {
+   "tamanho": 52132,
+   "sha256": "5c768a5baf16a55ee00125bf92d170707f2949c9557b353215fe60d3ea3b63ce"
+  },
+  "era-de-ragnarok/cartas/gaia_caminho.webp": {
+   "tamanho": 58280,
+   "sha256": "026c8003eeb9e5c4e73aed482433f12819b02a0d659a185daf1ba151a0012a97"
+  },
+  "era-de-ragnarok/cartas/gaia_esporos.webp": {
+   "tamanho": 61398,
+   "sha256": "076bc88912e06ec1bce0f138ca62151ed34c2233b505389062e3e74ce83180f8"
+  },
+  "era-de-ragnarok/cartas/gaia_florescer.webp": {
+   "tamanho": 53720,
+   "sha256": "4769eb1c7db1074cb9165691941908bd21e5bd8b36dd5426895bf03520a0dfa2"
+  },
+  "era-de-ragnarok/cartas/gaia_furia.webp": {
+   "tamanho": 52934,
+   "sha256": "72c6965b9754559e653a15010e4eee323ad8ce2d532d42876d27de1431671dc2"
+  },
+  "era-de-ragnarok/cartas/gaia_purificacao.webp": {
+   "tamanho": 56006,
+   "sha256": "b257445c346643efc926ac3180b2cd2f2799a8f94dc900e77a7ce5d15f27c710"
+  },
+  "era-de-ragnarok/cartas/gaia_raizes.webp": {
+   "tamanho": 55404,
+   "sha256": "febab3137cefafb1d63cd991a0b8a1912002cf4c09543ae9f128ba98dcf8d100"
+  },
+  "era-de-ragnarok/cartas/gaia_seiva.webp": {
+   "tamanho": 53514,
+   "sha256": "1472a998e37183c02831ab0db782f7582fbaace026fcf9ec039a580acfbc9e79"
+  },
+  "era-de-ragnarok/cartas/gaia_treants.webp": {
+   "tamanho": 54622,
+   "sha256": "6ea14a8c61eccae1c016759004d70a7c0154992e5b41abc5c56ca859c6ea4c27"
+  },
+  "era-de-ragnarok/cartas/imperium_anexacao.webp": {
+   "tamanho": 55990,
+   "sha256": "1ddcfbe0ca045c8a28719558fe7744b614242b9f756de110b0ae6ca80a08da41"
+  },
+  "era-de-ragnarok/cartas/imperium_cerco.webp": {
+   "tamanho": 54818,
+   "sha256": "8feff502fff1778bd7d4440a5775a5952ce27f3cc02649bc31abf2d1b880622b"
+  },
+  "era-de-ragnarok/cartas/imperium_decreto.webp": {
+   "tamanho": 49668,
+   "sha256": "b4c4c5002a374baa355094d29e0ef77e97d225c7c750e7a83dc8d749c6ef11b3"
+  },
+  "era-de-ragnarok/cartas/imperium_egide.webp": {
+   "tamanho": 57096,
+   "sha256": "607f26fa40e44cd74cb09bdc5b1c248a9030798c1aa571adb8a8a1e00b0d4577"
+  },
+  "era-de-ragnarok/cartas/imperium_estrada.webp": {
+   "tamanho": 59002,
+   "sha256": "684283d0bbf0fbd5e5c8e0504c6551af9737ee5e15de5d1d1e1b5aa356945362"
+  },
+  "era-de-ragnarok/cartas/imperium_lanca.webp": {
+   "tamanho": 52008,
+   "sha256": "7fe119cae560a4c0fce6f9fddd0216f71ab6a3d7bd915d2b4cf0a1f70b425cae"
+  },
+  "era-de-ragnarok/cartas/imperium_passo.webp": {
+   "tamanho": 64548,
+   "sha256": "fa7fa2086f221a0863affcfcd38daa7a4e2f06c82a58cf964f645bbb2b54783b"
+  },
+  "era-de-ragnarok/cartas/imperium_refracao.webp": {
+   "tamanho": 57010,
+   "sha256": "fe70de9df6a0d1af27720a55fd09a8fdd21f75b5566d2f9e99eef544867fef49"
+  },
+  "era-de-ragnarok/cartas/vazio_colapso.webp": {
+   "tamanho": 51266,
+   "sha256": "3adde0a6bd330399251ccf8da5eaea6ee46338306ef4e88da8973cc2a5d62d23"
+  },
+  "era-de-ragnarok/cartas/vazio_cultistas.webp": {
+   "tamanho": 46682,
+   "sha256": "4435e5e2964b6618a7d619593bb582f00db93cd9612bc708558d295fe4e9d3f6"
+  },
+  "era-de-ragnarok/cartas/vazio_devorar.webp": {
+   "tamanho": 44644,
+   "sha256": "b29065e1fa320eadc4497186b97de783fb3ea8f7509009c6f0a58d2f570ea3fd"
+  },
+  "era-de-ragnarok/cartas/vazio_eco.webp": {
+   "tamanho": 53334,
+   "sha256": "8a0d9f86292f97d601f37e7ece59c399fe8e681fda465356160089c24c93dadc"
+  },
+  "era-de-ragnarok/cartas/vazio_fenda.webp": {
+   "tamanho": 53366,
+   "sha256": "e7003dbde7f25d19d7c071293504806aa3c1455122c0b9fd2609e40989855611"
+  },
+  "era-de-ragnarok/cartas/vazio_fome.webp": {
+   "tamanho": 44536,
+   "sha256": "c738ad3577d9a3d35ebbbc43ead7f0c9f566317479385d35c36c1e8907d70c69"
+  },
+  "era-de-ragnarok/cartas/vazio_mare.webp": {
+   "tamanho": 46052,
+   "sha256": "eb4815c17dc895d41f80ddae5041558311e7e272406ceb4e1e78d306c62cd82c"
+  },
+  "era-de-ragnarok/cartas/vazio_silencio.webp": {
+   "tamanho": 46614,
+   "sha256": "10e93ce035e5f57ed671790028a2f7a29fb4ff120ff334f21fbd883aa970254a"
+  },
+  "era-de-ragnarok/fundo-alvorecer.webp": {
+   "tamanho": 649472,
+   "sha256": "09a7b13dbeac297de1d02081b16d19d32a46a5776b377c68bf507ab09ad447c8"
+  },
+  "era-de-ragnarok/fundo-gaia.webp": {
+   "tamanho": 578956,
+   "sha256": "4a8c91513a0926bdd5ccfd3e06b69e5ddefc5b9d88c9d2a26c089009305fcee7"
+  },
+  "era-de-ragnarok/fundo-imperium.webp": {
+   "tamanho": 476090,
+   "sha256": "c4841ac252152fcfd18bbd50269bbeb3c043c4404ea5d3a164fa33c723e80c32"
+  },
+  "era-de-ragnarok/fundo-vazio.webp": {
+   "tamanho": 449960,
+   "sha256": "95edd8e184e6142fecdb61e938908b7648e5af2dc7c9c9aa97fe915a2030ce0e"
+  },
+  "era-de-ragnarok/fundo.webp": {
+   "tamanho": 628182,
+   "sha256": "51738b530e006b6ceea1bb007da4a9c6655100270986728bc24d2723d2042009"
+  },
+  "era-de-ragnarok/galeria/abertura.webp": {
+   "tamanho": 100366,
+   "sha256": "9ed61213a502e6af99b9f8dcbb7fc843d3b464565704e782df0bec52570775d4"
+  },
+  "era-de-ragnarok/galeria/lanca-de-mana.webp": {
+   "tamanho": 219954,
+   "sha256": "7a6ef96f4900e878f82f4719a763bb502ab380597e4e07f3739f2548f055567a"
+  },
+  "era-de-ragnarok/galeria/midgard.webp": {
+   "tamanho": 312992,
+   "sha256": "bb190a21c972a7adc7c828d5485cabde9534a8c44e4d8ad2eff11ac500c651c7"
+  },
+  "era-de-ragnarok/galeria/partida.webp": {
+   "tamanho": 295998,
+   "sha256": "9f2b1bc902af963abc00dabf74c6d3d77b5664d0ba3a74147f01e42e1ad6dc33"
+  },
+  "era-de-ragnarok/galeria/serpente.webp": {
+   "tamanho": 234152,
+   "sha256": "3b626f379d3c41de6b369d99366d2f154271a1c3fd63f1e1bac75edf90368c47"
+  },
+  "era-de-ragnarok/galeria/tutorial.webp": {
+   "tamanho": 218864,
+   "sha256": "fbd39a3ab0545f3fed2db19f96753029f1057ad7c3d8982e0e89fc9e9acd5e9b"
+  },
+  "era-de-ragnarok/icone.webp": {
+   "tamanho": 25912,
+   "sha256": "84a19b833fce1767d0339498714c90981bf997695cc75b54a29ab1ae6e22d69f"
+  },
+  "era-de-ragnarok/logo.webp": {
+   "tamanho": 258546,
+   "sha256": "dee34fe12f6d8b3cdf009555ee5c54fc5321ec72bb158990ba170ed935086577"
+  },
+  "era-de-ragnarok/tema.ogg": {
+   "tamanho": 2428178,
+   "sha256": "17e06f1b6d0bfac045c1800d1cc8a01657e16e1eb01c2ce180c991062e87e827"
+  },
+  "era-de-ragnarok/titulo.ttf": {
+   "tamanho": 10608,
+   "sha256": "8d00fd89fd08126dad50a5ca1e9d4d08d641abdeebdf75e4ede3794aea1882af"
+  }
+ }
+}
