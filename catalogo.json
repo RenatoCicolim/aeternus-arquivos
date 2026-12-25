@@ -1,8 +1,13 @@
 {
  "formato": 1,
- "edicao": 3,
+ "edicao": 4,
  "fonte": "https://raw.githubusercontent.com/RenatoCicolim/aeternus-arquivos/main",
- "launcher": {},
+ "launcher": {
+  "versao": "0.1.6",
+  "url": "launcher/aeternus-0.1.6.pck",
+  "tamanho": 694488,
+  "sha256": "887409c46b56eaffd55f0d58afcc439dfdf967588b530e1940ddfe9d2aa9faf9"
+ },
  "jogos": [
   {
    "id": "era-de-ragnarok",
