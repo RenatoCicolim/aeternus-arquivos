@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "edicao": 8,
+ "edicao": 9,
  "fonte": "https://raw.githubusercontent.com/RenatoCicolim/aeternus-arquivos/main",
  "launcher": {
   "versao": "0.1.10",
@@ -229,6 +229,18 @@
    ],
    "novidades": [
     {
+     "versao": "0.12",
+     "data": "28 de dezembro de 2026",
+     "itens": [
+      "Partidas online aguentam cortes de internet de até 25 segundos.",
+      "Quem cai, ou fecha o jogo, volta à partida com a própria nação.",
+      "Se o anfitrião cair, ele reabre a partida em rede de onde parou.",
+      "Se um jogador se ausenta por 2 minutos, a máquina termina a vez dele.",
+      "O jogo lembra seu nome e o último endereço digitado.",
+      "Para jogar online, todos na mesa precisam da versão 0.12."
+     ]
+    },
+    {
      "versao": "0.11.1",
      "data": "24 de dezembro de 2026",
      "itens": [
@@ -264,13 +276,13 @@
     }
    ],
    "pacote": {
-    "versao": "0.11.1",
-    "url": "https://github.com/RenatoCicolim/aeternus-arquivos/releases/download/r1/EraDeRagnarok.zip",
+    "executavel": "EraDeRagnarok/EraDeRagnarok.exe",
+    "versao": "0.12",
     "nome": "EraDeRagnarok.zip",
-    "tamanho": 218803955,
-    "instalado": 317604919,
-    "sha256": "616ec83dcdffddaf7a8ddeadf07d7bc4e97ee5cf8986c955c188d480fd16cbd8",
-    "executavel": "EraDeRagnarok/EraDeRagnarok.exe"
+    "tamanho": 218814732,
+    "instalado": 317614423,
+    "sha256": "eeffea346163fd6def12198c21364e644b5ae7e21a5b9d2ed3fc20c884d48e05",
+    "url": "https://github.com/RenatoCicolim/aeternus-arquivos/releases/download/r2/EraDeRagnarok.zip"
    }
   }
  ],
