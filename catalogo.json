@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "edicao": 9,
+ "edicao": 10,
  "fonte": "https://raw.githubusercontent.com/RenatoCicolim/aeternus-arquivos/main",
  "launcher": {
   "versao": "0.1.10",
@@ -229,6 +229,21 @@
    ],
    "novidades": [
     {
+     "versao": "0.13",
+     "data": "29 de dezembro de 2026",
+     "itens": [
+      "Partida rápida: de 10 a 15 rodadas, sem trégua e com mais cartas e mana.",
+      "Todos colocam tropas ao mesmo tempo no começo da rodada e apertam \"Pronto\".",
+      "A ordem dos turnos muda a cada rodada, e o equilíbrio foi refeito.",
+      "Quem perde a conexão tem 60 segundos para voltar, e o jogo reconecta sozinho.",
+      "Online, todos veem o resultado dos dados ao mesmo tempo.",
+      "Jogo mais leve, com pacotes gráficos nas configurações de vídeo.",
+      "O mapa não pisca mais ao aproximar e afastar a câmera.",
+      "As partidas salvas em versões anteriores não abrem nesta.",
+      "Para jogar online, todos na mesa precisam da versão 0.13."
+     ]
+    },
+    {
      "versao": "0.12",
      "data": "28 de dezembro de 2026",
      "itens": [
@@ -277,12 +292,12 @@
    ],
    "pacote": {
     "executavel": "EraDeRagnarok/EraDeRagnarok.exe",
-    "versao": "0.12",
+    "versao": "0.13",
     "nome": "EraDeRagnarok.zip",
-    "tamanho": 218814732,
-    "instalado": 317614423,
-    "sha256": "eeffea346163fd6def12198c21364e644b5ae7e21a5b9d2ed3fc20c884d48e05",
-    "url": "https://github.com/RenatoCicolim/aeternus-arquivos/releases/download/r2/EraDeRagnarok.zip"
+    "tamanho": 219268592,
+    "instalado": 318107111,
+    "sha256": "e89fcb66afdb9d03f9d5cfad03bd28b3676c690fc73d5ec0df6705128b3593f5",
+    "url": "https://github.com/RenatoCicolim/aeternus-arquivos/releases/download/r3/EraDeRagnarok.zip"
    }
   }
  ],
