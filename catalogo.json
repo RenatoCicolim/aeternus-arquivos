@@ -1,12 +1,12 @@
 {
  "formato": 1,
- "edicao": 10,
+ "edicao": 11,
  "fonte": "https://raw.githubusercontent.com/RenatoCicolim/aeternus-arquivos/main",
  "launcher": {
-  "versao": "0.1.10",
-  "url": "launcher/aeternus-0.1.10.pck",
-  "tamanho": 915144,
-  "sha256": "f5503b5a2019288472910aeeff2ab766597e43f41a35abe893e8582954fb9aed"
+  "versao": "0.1.11",
+  "url": "launcher/aeternus-0.1.11.pck",
+  "tamanho": 915176,
+  "sha256": "14b0ebd8f7534470452fd14e630ebe51dfa268327c124bcc10cb8f028342a773"
  },
  "jogos": [
   {
