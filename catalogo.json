@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "edicao": 13,
+ "edicao": 14,
  "fonte": "https://raw.githubusercontent.com/RenatoCicolim/aeternus-arquivos/main",
  "launcher": {
   "versao": "0.1.12",
@@ -18,7 +18,7 @@
     "Estratégia por turnos",
     "Windows 10 ou 11"
    ],
-   "discord": "1587887593528492195",
+   "discord": "jogo",
    "cores": {
     "fundo": "#131b20",
     "painel": "#1f2a30",
@@ -230,6 +230,19 @@
    ],
    "novidades": [
     {
+     "versao": "0.13.1",
+     "data": "30 de dezembro de 2026",
+     "itens": [
+      "Seu perfil do Discord mostra a partida: nação, rodada e tempo de jogo. Dá para desligar em Configurações, na aba Interface.",
+      "Ícone próprio na janela e na barra de tarefas.",
+      "A janela se chama só \"Era de Ragnarök\", sem o \"(DEBUG)\".",
+      "Na primeira abertura, o jogo oferece um atalho na área de trabalho.",
+      "No mapa, ficou mais fácil ver de qual território sai cada rota marítima.",
+      "As partidas salvas na 0.13 continuam abrindo.",
+      "Quem tem a 0.13.1 joga online com quem ainda está na 0.13."
+     ]
+    },
+    {
      "versao": "0.13",
      "data": "29 de dezembro de 2026",
      "itens": [
@@ -293,12 +306,12 @@
    ],
    "pacote": {
     "executavel": "EraDeRagnarok/EraDeRagnarok.exe",
-    "versao": "0.13",
+    "versao": "0.13.1",
     "nome": "EraDeRagnarok.zip",
-    "tamanho": 219268592,
-    "instalado": 318107111,
-    "sha256": "e89fcb66afdb9d03f9d5cfad03bd28b3676c690fc73d5ec0df6705128b3593f5",
-    "url": "https://github.com/RenatoCicolim/aeternus-arquivos/releases/download/r3/EraDeRagnarok.zip"
+    "tamanho": 221527499,
+    "instalado": 318458700,
+    "sha256": "005f43e5377308862cf5ddf17e84be55ccae8b3dd6c85ccdb6eef333e872aa5d",
+    "url": "https://github.com/RenatoCicolim/aeternus-arquivos/releases/download/r4/EraDeRagnarok.zip"
    }
   }
  ],
