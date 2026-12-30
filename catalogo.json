@@ -1,12 +1,12 @@
 {
  "formato": 1,
- "edicao": 11,
+ "edicao": 13,
  "fonte": "https://raw.githubusercontent.com/RenatoCicolim/aeternus-arquivos/main",
  "launcher": {
-  "versao": "0.1.11",
-  "url": "launcher/aeternus-0.1.11.pck",
-  "tamanho": 915176,
-  "sha256": "14b0ebd8f7534470452fd14e630ebe51dfa268327c124bcc10cb8f028342a773"
+  "versao": "0.1.12",
+  "url": "launcher/aeternus-0.1.12.pck",
+  "tamanho": 919928,
+  "sha256": "83d6e253afdff462946657b6ed96e16b00612570e8323eaa71067921188fc4fb"
  },
  "jogos": [
   {
@@ -18,6 +18,7 @@
     "Estratégia por turnos",
     "Windows 10 ou 11"
    ],
+   "discord": "1587887593528492195",
    "cores": {
     "fundo": "#131b20",
     "painel": "#1f2a30",
