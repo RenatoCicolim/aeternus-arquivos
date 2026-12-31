@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "edicao": 15,
+ "edicao": 16,
  "fonte": "https://raw.githubusercontent.com/RenatoCicolim/aeternus-arquivos/main",
  "launcher": {
   "versao": "0.1.13",
@@ -230,6 +230,19 @@
    ],
    "novidades": [
     {
+     "versao": "0.14",
+     "data": "31 de dezembro de 2026",
+     "itens": [
+      "Cada jogada tem tempo máximo: 30 segundos na partida rápida, 1 minuto na média e 1 minuto e meio na longa.",
+      "Na alocação, quando o tempo acaba, as tropas que faltam se dividem por igual entre os seus territórios.",
+      "No combate, o fim do tempo leva à manobra. Na manobra, passa a vez.",
+      "Cada ataque, movimento ou carta recomeça a contagem. A máquina e o tutorial não têm limite.",
+      "Depois de uma conquista, o painel diz de onde e para onde as tropas vão, e quantas ficam.",
+      "As partidas salvas na 0.13 e na 0.13.1 continuam abrindo.",
+      "Para jogar online, todos na mesa precisam da versão 0.14."
+     ]
+    },
+    {
      "versao": "0.13.1",
      "data": "30 de dezembro de 2026",
      "itens": [
@@ -306,12 +319,12 @@
    ],
    "pacote": {
     "executavel": "EraDeRagnarok/EraDeRagnarok.exe",
-    "versao": "0.13.1",
+    "versao": "0.14",
     "nome": "EraDeRagnarok.zip",
-    "tamanho": 221527499,
-    "instalado": 318458700,
-    "sha256": "005f43e5377308862cf5ddf17e84be55ccae8b3dd6c85ccdb6eef333e872aa5d",
-    "url": "https://github.com/RenatoCicolim/aeternus-arquivos/releases/download/r4/EraDeRagnarok.zip"
+    "tamanho": 221529066,
+    "instalado": 318460828,
+    "sha256": "ecc04ff0b5eed803369507a259fc78d0f1b02a1640160dbc0c8a598fe6cbb1d9",
+    "url": "https://github.com/RenatoCicolim/aeternus-arquivos/releases/download/r5/EraDeRagnarok.zip"
    }
   }
  ],
